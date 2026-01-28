@@ -1,0 +1,27 @@
+{
+  "name": "cuddly-octo-adventure",
+  "version": "1.0.0",
+  "description": "test",
+  "keywords": [
+    "a"
+  ],
+  "homepage": "https://github.com/taynancid/cuddly-octo-adventure#readme",
+  "bugs": {
+    "url": "https://github.com/taynancid/cuddly-octo-adventure/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/taynancid/cuddly-octo-adventure.git"
+  },
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "hello"
+  },
+  "dependencies": {
+    "cors": "^2.8.6",
+    "express": "^5.2.1"
+  }
+}
